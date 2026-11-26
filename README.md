@@ -1,4 +1,4 @@
-# Laboratório de GitHub
+# Laboratório de GitHub -- Uma dádiva da computação
 Nome: william falenski
 Curso: Ciência da Computação
 Disciplina: INF01087
