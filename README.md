@@ -1,4 +1,4 @@
-# Laboratório de GitHub
+# Laboratório de GitHub -- Entendendo como resolver conflitos
 Nome: william falenski
 Curso: Ciência da Computação
 Disciplina: INF01087
